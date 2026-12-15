@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme { --font-serif: "Cormorant Garamond", "Noto Serif Malayalam", Georgia, serif; --font-label: "Jost", "Noto Sans Malayalam", system-ui, sans-serif;
+  --color-ivory:#FBF8F1; --color-champagne:#F5EDDE; --color-gold:#b8975a; --color-ink:#3a2e22; --color-choc:#22160c; }
+html{scroll-behavior:smooth} body{margin:0;background:#FBF8F1;color:#3a2e22;font-family:var(--font-serif);font-size:20px;overflow-x:hidden}
+.label{font-family:var(--font-label);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.btn{font-family:var(--font-label);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid #b8975a;color:#3a2e22;padding:.8rem 1.4rem;border-radius:999px;background:transparent;cursor:pointer;transition:background .3s}
+.btn:hover{background:#b8975a22} .btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #b8975a;outline-offset:3px}
+.field{width:100%;background:transparent;border:0;border-bottom:1px solid #b8975a;padding:.6rem 0;font:inherit;font-size:1.3rem;text-align:center;color:inherit}
+.nw{white-space:nowrap}
+html[lang=ml] .label{letter-spacing:.04em;text-transform:none;font-size:.8rem}html[lang=ml] .italic{font-style:normal}html[lang=ml] body{line-height:1.7}
