@@ -48,7 +48,8 @@ export default function Invitation() {
   return (
     <section ref={ref} id="invitation" className="bg-ivory px-5 py-20">
       <div className="mx-auto flex max-w-3xl justify-between"><Branch p={p} /><Branch p={p} flip /></div>
-      <div className="mx-auto -mt-16 grid max-w-3xl gap-6 sm:grid-cols-2 sm:items-start"><Card e={w.ceremony} side="l" /><Card e={w.reception} side="r" /></div>
+      <div className="mx-auto -mt-16 grid max-w-3xl gap-6 sm:grid-cols-2 sm:items-start"><Card e={w.reception} side="l" /><Card e={w.ceremony} side="r" /></div>
       <svg viewBox="0 0 200 4" className="mx-auto mt-12 w-48" aria-hidden><motion.path d="M0 2H200" stroke="#b8975a" strokeWidth="1" style={{ pathLength: line }} /></svg>
     </section>)
 }
+
